@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @Dugumo2
+/src/backend/database.py @Dugumo2
+/src/backend/routers/auth.py @Dugumo2
+
+# User-facing assets
+/src/static/ @Dugumo2
